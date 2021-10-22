@@ -46,7 +46,7 @@ bboxs = (
     pd.read_csv("./data/oidv6-train-annotations-bbox.csv")
     .append(pd.read_csv("./data/test-annotations-bbox.csv"))
     .append(pd.read_csv("./data/validation-annotations-bbox.csv"))
-)
+)[:200000]
 print(len(bboxs))
 images_and_bbox_and_imgid_ = []
 imgids = []
